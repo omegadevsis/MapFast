@@ -59,7 +59,7 @@ namespace MapLib.Configuration
         /// Especifica de onde mapear o valor do membro.
         /// </summary>
         /// <param name="sourceMember">Expressão que seleciona o membro de origem</param>
-        void MapFrom(Expression<Func<TSource, TMember>> sourceMember);
+        void MapFromExpression(Expression<Func<TSource, TMember>> sourceMember);
 
         /// <summary>
         /// Especifica de onde mapear o valor do membro usando uma função customizada.
