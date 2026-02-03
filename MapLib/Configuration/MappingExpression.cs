@@ -69,7 +69,7 @@ namespace MapLib.Configuration
         internal LambdaExpression? SourceExpression { get; private set; }
         internal Delegate? ValueResolver { get; private set; }
 
-        public void MapFrom(Expression<Func<TSource, TMember>> sourceMember)
+        public void MapFromExpression(Expression<Func<TSource, TMember>> sourceMember)
         {
             SourceExpression = sourceMember ?? throw new ArgumentNullException(nameof(sourceMember));
         }
